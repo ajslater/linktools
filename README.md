@@ -11,6 +11,17 @@ your path:
 uv tool install .
 ```
 
+uv puts the command in `~/.local/bin`. If that directory is not on your `PATH`,
+`uv tool update-shell` adds it.
+
+This installs a copy of the checkout, so run the same command again to pick up
+later changes. Or install it editable, and the command always runs the code in
+the checkout:
+
+```sh
+uv tool install -e .
+```
+
 ## Usage
 
 ```sh
